@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T04:41:01.651114+00:00",
+  "generated_at": "2026-12-16T19:49:37.649512+00:00",
   "date": "2026-12-16",
   "summary": {
     "total": 14,
@@ -78,7 +78,7 @@
             "jumuah": [
               "1:00 PM"
             ],
-            "sunrise": "6:43 AM",
+            "sunrise": "6:44 AM",
             "source": "athanplus_live (masjid_id=VKpDmoKP)",
             "last_updated": "2026-12-16",
             "notes": "Live iqamah times via Athan+/Masjidal. masjid_id=VKpDmoKP"
@@ -194,11 +194,11 @@
           "data_group": "scrape",
           "masjidal_id": null,
           "timings": {
-            "fajr": "05:30",
+            "fajr": "05:31",
             "dhuhr": "11:44",
-            "asr": "14:26",
-            "maghrib": "16:44",
-            "isha": "17:57",
+            "asr": "14:27",
+            "maghrib": "16:45",
+            "isha": "17:58",
             "sunrise": "06:44",
             "jumuah": [
               "1:00 PM"
@@ -217,11 +217,11 @@
           "data_group": "scrape",
           "masjidal_id": null,
           "timings": {
-            "fajr": "05:30",
+            "fajr": "05:31",
             "dhuhr": "11:44",
-            "asr": "14:26",
-            "maghrib": "16:44",
-            "isha": "17:57",
+            "asr": "14:27",
+            "maghrib": "16:45",
+            "isha": "17:58",
             "sunrise": "06:44",
             "jumuah": [
               "1:00 PM"
@@ -246,11 +246,11 @@
           "data_group": "fallback",
           "masjidal_id": null,
           "timings": {
-            "fajr": "05:30",
+            "fajr": "05:31",
             "dhuhr": "11:44",
-            "asr": "14:26",
-            "maghrib": "16:44",
-            "isha": "17:57",
+            "asr": "14:27",
+            "maghrib": "16:45",
+            "isha": "17:58",
             "sunrise": "06:44",
             "jumuah": [],
             "source": "aladhan_api_calculated",
@@ -267,11 +267,11 @@
           "data_group": "fallback",
           "masjidal_id": null,
           "timings": {
-            "fajr": "05:30",
+            "fajr": "05:31",
             "dhuhr": "11:44",
-            "asr": "14:26",
-            "maghrib": "16:44",
-            "isha": "17:57",
+            "asr": "14:27",
+            "maghrib": "16:45",
+            "isha": "17:58",
             "sunrise": "06:44",
             "jumuah": [],
             "source": "aladhan_api_calculated",
@@ -288,11 +288,11 @@
           "data_group": "fallback",
           "masjidal_id": null,
           "timings": {
-            "fajr": "05:30",
+            "fajr": "05:31",
             "dhuhr": "11:44",
-            "asr": "14:26",
-            "maghrib": "16:44",
-            "isha": "17:57",
+            "asr": "14:27",
+            "maghrib": "16:45",
+            "isha": "17:58",
             "sunrise": "06:44",
             "jumuah": [],
             "source": "aladhan_api_calculated",
@@ -309,11 +309,11 @@
           "data_group": "fallback",
           "masjidal_id": null,
           "timings": {
-            "fajr": "05:30",
+            "fajr": "05:31",
             "dhuhr": "11:44",
-            "asr": "14:26",
-            "maghrib": "16:44",
-            "isha": "17:57",
+            "asr": "14:27",
+            "maghrib": "16:45",
+            "isha": "17:58",
             "sunrise": "06:44",
             "jumuah": [],
             "source": "aladhan_api_calculated",
@@ -330,11 +330,11 @@
           "data_group": "fallback",
           "masjidal_id": null,
           "timings": {
-            "fajr": "05:30",
+            "fajr": "05:31",
             "dhuhr": "11:44",
-            "asr": "14:26",
-            "maghrib": "16:44",
-            "isha": "17:57",
+            "asr": "14:27",
+            "maghrib": "16:45",
+            "isha": "17:58",
             "sunrise": "06:44",
             "jumuah": [],
             "source": "aladhan_api_calculated",
